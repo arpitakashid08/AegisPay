@@ -1,0 +1,69 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build files
+dist/
+build/
+.next/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Python environment
+*.egg-info/
+
+# OS files
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Local uploads
+uploads/
+storage/
+
+# Temporary files
+tmp/
+temp/
+
+# Personal files
+personal/
+private/
+secrets/
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Test/cache
+.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Local configuration
+*.local
